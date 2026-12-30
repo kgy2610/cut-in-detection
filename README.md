@@ -9,3 +9,5 @@ YOLO 기반 고속도로 끼어들기 탐지 프로젝트
 
 ## 커밋 규칙
 `feat` / `fix` / `docs` / `style` / `refactor`
+
+---
